@@ -1,0 +1,27 @@
+@media print {
+  .navbar,
+  .sidebar,
+  .footer,
+  .toast-stack,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #24103D !important;
+  }
+
+  .card,
+  .ticket-pass {
+    box-shadow: none !important;
+    border: 1px solid #4B1E7A !important;
+    background: #F3E8FF !important;
+    color: #24103D !important;
+    break-inside: avoid;
+  }
+
+  h1, h2, h3, h4, strong {
+    color: #24103D !important;
+  }
+}
