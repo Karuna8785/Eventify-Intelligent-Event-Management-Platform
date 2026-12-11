@@ -1,0 +1,84 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: var(--bg-canvas);
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(165, 109, 226, 0.18) 0%, transparent 40%),
+    radial-gradient(circle at 88% 20%, rgba(112, 56, 165, 0.25) 0%, transparent 45%),
+    radial-gradient(circle at 50% 90%, rgba(75, 30, 122, 0.35) 0%, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 0.5em;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.22;
+  color: var(--text-primary);
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--ev-light-lilac);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--ev-pale-lavender);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ev-deep-plum);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ev-vivid-violet);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ev-soft-amethyst);
+}

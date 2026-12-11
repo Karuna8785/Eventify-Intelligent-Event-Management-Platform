@@ -1,0 +1,74 @@
+/**
+ * Eventify Design Tokens
+ * Strict 6-color Royal Violet & Lavender Palette:
+ *   #24103D | #4B1E7A | #7038A5 | #A56DE2 | #D6B6F5 | #F3E8FF
+ */
+
+:root {
+  /* Core Brand Palette */
+  --ev-deep-plum: #24103D;
+  --ev-royal-purple: #4B1E7A;
+  --ev-vivid-violet: #7038A5;
+  --ev-soft-amethyst: #A56DE2;
+  --ev-light-lilac: #D6B6F5;
+  --ev-pale-lavender: #F3E8FF;
+
+  /* Semantic Surfaces & Text */
+  --bg-canvas: #24103D;
+  --bg-surface: #4B1E7A;
+  --bg-surface-elevated: rgba(75, 30, 122, 0.85);
+  --bg-surface-soft: rgba(112, 56, 165, 0.35);
+  --bg-light-card: #F3E8FF;
+  --bg-lilac-tint: #D6B6F5;
+
+  --text-primary: #F3E8FF;
+  --text-secondary: #D6B6F5;
+  --text-muted: #A56DE2;
+  --text-on-light: #24103D;
+  --text-on-light-muted: #4B1E7A;
+
+  --border-subtle: rgba(214, 182, 245, 0.22);
+  --border-strong: rgba(165, 109, 226, 0.55);
+  --border-light: #D6B6F5;
+
+  /* Gradients */
+  --grad-hero: linear-gradient(135deg, #24103D 0%, #4B1E7A 48%, #7038A5 100%);
+  --grad-accent: linear-gradient(135deg, #7038A5 0%, #A56DE2 100%);
+  --grad-card: linear-gradient(160deg, rgba(75, 30, 122, 0.92) 0%, rgba(36, 16, 61, 0.96) 100%);
+  --grad-pill: linear-gradient(90deg, #A56DE2 0%, #D6B6F5 100%);
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(36, 16, 61, 0.35);
+  --shadow-md: 0 10px 28px rgba(36, 16, 61, 0.45);
+  --shadow-lg: 0 20px 50px rgba(36, 16, 61, 0.65);
+  --shadow-glow: 0 0 24px rgba(165, 109, 226, 0.38);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-smooth);
+  --transition-base: 240ms var(--ease-smooth);
+}
