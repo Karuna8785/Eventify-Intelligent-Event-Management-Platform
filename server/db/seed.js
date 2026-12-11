@@ -7,6 +7,7 @@ import {
   USER_ROLES,
 } from '../config/constants.js';
 import { buildQrPayload, generateQrAssets } from '../services/qrService.js';
+import { buildExtraSeedEvents } from './extraSeedEvents.js';
 import { db } from './store.js';
 
 /**
@@ -361,6 +362,7 @@ export async function seedDatabaseIfEmpty() {
       createdAt: daysFromNow(-10),
       updatedAt: daysFromNow(-1),
     },
+    ...buildExtraSeedEvents(daysFromNow),
   ];
 
   // Create initial bookings with real QR codes
